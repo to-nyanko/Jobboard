@@ -3,6 +3,11 @@
 Java（Spring Boot）を用いた、求人企業と求職者を繋ぐ求人情報管理・検索アプリケーションです。
 プログラミングスクールで学んだ基礎知識を定着させ、実務を意識した堅牢な設計・セキュリティ実装を行うために、ゼロから設計・開発を行いました。
 
+<img width="1510" height="862" alt="image" src="https://github.com/user-attachments/assets/f59e102e-fbce-4ccd-b9c7-7c7f9695f698" />
+
+<img width="1512" height="858" alt="image" src="https://github.com/user-attachments/assets/c5e6c507-db69-49ff-bb04-4ace1c704a4b" />
+
+<img width="1512" height="862" alt="image" src="https://github.com/user-attachments/assets/faf0b912-6871-4125-af53-cd7a10672b3f" />
 ---
 
 ## ・ 使用技術（技術スタック）
@@ -41,7 +46,7 @@ Java（Spring Boot）を用いた、求人企業と求職者を繋ぐ求人情�
 
 ---
 
-## ・ 開発で苦労した点
+## ・ 開発で苦労した点・エラーとの戦い
 
 開発を進める中で多くのエラーに直面しましたが、ログを一つずつ読み解きながら自力で解決策を導き出しました。
 
